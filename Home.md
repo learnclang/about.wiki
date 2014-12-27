@@ -1,18 +1,19 @@
-## Learning the C family of languages
+![image](https://cloud.githubusercontent.com/assets/2152766/5562244/9ba0e3da-8e04-11e4-8864-0cb04b9da506.png)
+
 
 This organisation is for those interested in learning the C family of programming languages; primarily C and C++ along with interesting libraries, such as Qt and OpenGL, for use in the computer generated graphics industries like Games and Film.
 
-#### Pre-requisities
+##### Pre-requisities
 
 You're assumed to have touched source-code before, be it in Python, Lua or any other higher level language. If you haven't, I recommend having a look at http://learnpythonthehardway.org/book/ to get you started.
 
-#### How does this work?
+##### How does this work?
 
 We'll complete small projects, each building upon knowledge gained in previous projects.
 
 Starting with compiling a standard "Hello, world" application in C using the OS of your choice, to getting windows up and running using Qt and graphics to show up using OpenGL and C++.
 
-#### How can I join?
+##### How can I join?
 
 Either follow the assignments at your own pace, or join the chat-room and share insights and ask questions.
 
@@ -43,7 +44,7 @@ And harness the available and distilled expertise available on-line, such as the
 - [Id Software (C)](https://github.com/id-Software)
 - [Unreal Editor (C++)](https://www.unrealengine.com/ue4-on-github)
 
-### Why not X, Y or Z?
+##### Why not X, Y or Z?
 
 There are newer and more modern languages that accomplish the same thing in less code. Why not learn those instead? Primarily due to point 2. It's similar to learning notes for playing the Piano, even though you already have perfect pitch and can improvize. By knowing how to read others music, you can pick things up and gain inspiration that would otherwise be out of reach.
 
