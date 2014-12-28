@@ -1,6 +1,6 @@
 ![image](https://cloud.githubusercontent.com/assets/2152766/5562244/9ba0e3da-8e04-11e4-8864-0cb04b9da506.png)
 
-## The 50,000ft view
+## 50,000ft view
 
 The goal of this organisation is to be able to produce *useful* software to aid in the production of next generation film and games.
 
