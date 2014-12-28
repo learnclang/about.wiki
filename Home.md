@@ -8,9 +8,7 @@ This organisation is for those interested in learning the C family of programmin
 
 #### Who am I
 
-My name is [Marcus][] and I've spent the past 8 years in feature film and commercials.
-
-I've worn a number of hats during this time.
+My name is [Marcus][] and I've spent the past 8 years in visual effects. I've worn a number of hats during this time.
 
 - Storyboard/animatic artist
 - Concept artist
