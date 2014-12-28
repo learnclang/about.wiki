@@ -1,38 +1,34 @@
 ![image](https://cloud.githubusercontent.com/assets/2152766/5562244/9ba0e3da-8e04-11e4-8864-0cb04b9da506.png)
 
+## The 50,000ft view
 
-This organisation is for those interested in learning the C family of programming languages; primarily C and C++ along with interesting libraries, such as Qt and OpenGL, for use in the computer generated graphics industries like Games and Film.
+The goal of this organisation is to be able to produce *useful* software to aid in the production of next generation film and games.
 
-##### Pre-requisities
+The way to get there is to learn by example and complete small projects, one at a time, together, on-line and document our progress in GitHub issues, wikis and chat rooms.
 
-You're assumed to have touched source-code before, be it in Python, Lua or any other higher level language. If you haven't, I recommend having a look at http://learnpythonthehardway.org/book/ to get you started.
+To participate in this organisation, you are assumed to have touched source-code before - be it in [Python][], [Lua][] or any other higher level language. If you haven't, I recommend having a look at [Learn Python the Hard Way](http://learnpythonthehardway.org/book) to get you started.
 
-##### How does this work?
+To join, either follow the assignments at your own pace, or join the chat-room and share insights and ask questions.
 
-We'll complete small projects, each building upon knowledge gained in previous projects.
-
-Starting with compiling a standard "Hello, world" application in C using the OS of your choice, to getting windows up and running using Qt and graphics to show up using OpenGL and C++.
-
-##### How can I join?
-
-Either follow the assignments at your own pace, or join the chat-room and share insights and ask questions.
-
-- [Chat room](https://gitter.im/learnclang)
+- [Chat](https://gitter.im/learnclang/general)
 
 Someone will add you to the organisation once you've shown interest, and from there you can add your own projects and share your progress with others.
 
-> The group will progress at a steady pace, so ideally you would join early and stick with the program as by the end of it there will be less discussion involving basics and instead lean more towards advanced topics, as the group will then have acquired a sufficient amount of knowledge to venture on.
+[Python]: http://python.org
+[Lua]: http://www.lua.org/
 
 ## Why learn C?
 
-If you're wondering why you should even bother looking at C, when you already know Python, Lua, Javascript or any other high-level langauge, take a moment to read through the following articles.
+You'll notice that I use C and C++ interchangeably. That's because, as I understand it, C++ is (almost) a superset of C and that most of what you learn through C is applicable to C++, but not much the other way around. But perhaps more importantly, C is smaller and might provide an easier transition into thinking like a programmer than C++; although this seems to have been argued both ways if you go Google about it.
+
+In any case, if you're questioning your own motivation for learning either C or C++ - especially when you already know Python, Lua, Javascript or some other high-level langauge - take a moment to read through the following articles.
 
 - http://programmers.stackexchange.com/questions/14744/i-dont-know-c-and-why-should-i-learn-it
 - http://www.cprogramming.com/whyc.html
 - http://radar.oreilly.com/2012/06/why-learn-c.html
 - http://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F
 
-Why am I doing it? Put simply, I'd like to manipulate and generate:
+Why am I personally doing it? Put simply, I'd like to manipulate and generate:
 
 - Geometry
 - Motion
@@ -46,6 +42,6 @@ And harness the available and distilled expertise available on-line, such as the
 
 ##### Why not X, Y or Z?
 
-There are newer and more modern languages that accomplish the same thing in less code. Why not learn those instead? Primarily due to point 2. It's similar to learning notes for playing the Piano, even though you already have perfect pitch and can improvize. By knowing how to read others music, you can pick things up and gain inspiration that would otherwise be out of reach.
+There are newer and more modern languages that accomplish the same thing in less code. Why not learn those instead? My primary motivation can be summarised in one word; resources. The C-family of languages have a long history and the internet and bookshops are filled with resources to get you familiar with how the computer works in ways that resources of newer languages simply cannot match.
 
-If anything, learn them all and pick the right tool for the right job.
+By learning C/C++, you give yourself the advantage of getting up to speed in Computer Science quicker and can then move onto more modern, specialised languages like Go.
