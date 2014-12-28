@@ -8,18 +8,10 @@ This organisation is for those interested in learning the C family of programmin
 
 #### Who am I
 
-My name is [Marcus][] and I've spent the past 8 years in visual effects. I've worn a number of hats during this time.
+Hey, I'm Marcus and I run a research-and-development startup called Abstract Factory.
 
-- Storyboard/animatic artist
-- Concept artist
-- Rigger (characters, creatures and props)
-- Animator (characters, creatures and props)
-- Simulation artist (cloth and particles)
-- Compositor (full cg)
-
-In both film, commercials and games.
-
-I'm running a research and development startup called [Abstract Factory Ltd.][af] in which I develop disruptive software for film and visual effects, primarily using Python but am now looking to complement these skills with real-time and performant alternatives - C and C++.
+- [Abstract Factory][af]
+- [LinkedIn][Marcus]
 
 [Marcus]: uk.linkedin.com/in/marcusottosson/
 [af]: http://abstractfactory.io
