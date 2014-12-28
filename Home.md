@@ -1,16 +1,32 @@
 ![image](https://cloud.githubusercontent.com/assets/2152766/5562244/9ba0e3da-8e04-11e4-8864-0cb04b9da506.png)
 
-
 This organisation is for those interested in learning the C family of programming languages; primarily C and C++ along with interesting libraries, such as Qt and OpenGL, for use in the computer generated graphics industries like Games and Film.
 
 - [[Introduction|introduction]]
 - [[Resources|resources]]
 
+#### Goals
+
+To gain a better understanding of how the computer works and the ability to produce software that aid in the creation of next-generation film and/or games.
+
+Some examples of projects we aim to comprehend, understand and eventually be able to build or contribute to ourselves.
+
+1. [OpenVDB - Dreamworks Animation](https://github.com/dreamworksanimation/openvdb)
+2. [Alembic - Sony Pictures](https://code.google.com/p/alembic/)
+3. [OpenEXR - Industrial Light and Magic](https://github.com/openexr/openexr)
+4. [OpenSubdiv - Pixar](https://github.com/PixarAnimationStudios/OpenSubdiv)
+5. [Id Software Games](https://github.com/id-Software)
+6. [Unreal Engine](https://www.unrealengine.com/ue4-on-github)
+
+To understand and potentially convert, if only in part, white papers from relevant conferences and research labs - e.g. Siggraph and Pixar Research.
+
+- http://graphics.pixar.com/library/
+
 #### Who am I
 
 Hey, I'm Marcus and I run a research-and-development startup called Abstract Factory.
 
-- [Abstract Factory][af]
+- [Company][af]
 - [LinkedIn][Marcus]
 
 [Marcus]: uk.linkedin.com/in/marcusottosson/
