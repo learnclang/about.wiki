@@ -3,7 +3,9 @@ Publicly accessibly resources for learning more about C and C++.
 ### C
 
 - [The C Programming Language, Dennis Ritchie][kandr]
+- [Learn C The Hard Way][lcthw]
 
+[lcthw]: http://c.learncodethehardway.org/book/
 [kandr]: http://www.iups.org/media/meeting_minutes/C.pdf
 
 ### OpenGL
