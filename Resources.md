@@ -2,7 +2,9 @@ Publicly accessibly resources for learning more about C and C++.
 
 ### C
 
-- [The C Programming Language][kandr]
+- [The C Programming Language, Dennis Ritchie][kandr]
+
+[kandr]: http://www.iups.org/media/meeting_minutes/C.pdf
 
 ### OpenGL
 
@@ -13,4 +15,25 @@ Publicly accessibly resources for learning more about C and C++.
 [opengl1]: http://www.opengl-tutorial.org/
 [opengl2]: http://www.mbsoftworks.sk/index.php?page=tutorials&series=1
 [opengl3]: http://arcsynthesis.org/gltut/
-[kandr]: http://www.iups.org/media/meeting_minutes/C.pdf
+
+### Rendering
+
+- [Physically Based Rendering, Matt Pharr][pbr]
+
+[pbr]: http://www.amazon.co.uk/Physically-Based-Rendering-Matt-Pharr/dp/0123750792/ref=asap_B0034NX0WA?ie=UTF8
+
+### Architecture
+
+- [API Design for C++, Martin Reddy][adc]
+- [Game Engine Arcitecture, Jason Gregory][gea]
+- [Mathematics for 3D Games and Computer Graphics, Eric Lengyel][m3gc]
+
+[m3gc]: http://www.amazon.co.uk/Mathematics-Game-Programming-Computer-Graphics/dp/1435458869/ref=pd_bxgy_b_img_z
+[adc]: http://www.amazon.co.uk/API-Design-C-Martin-Reddy/dp/0123850037/ref=sr_1_1?s=books&ie=UTF8&qid=1419760861&sr=1-1&keywords=api+c%2B%2B
+[gea]: http://www.amazon.co.uk/dp/1466560010/ref=rdr_ext_sb_ti_sims_2
+
+### Blogs
+
+- http://imagineraytracer.wordpress.com/
+- http://bitsquid.blogspot.co.uk/
+- https://molecularmusings.wordpress.com/
