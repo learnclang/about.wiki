@@ -4,4 +4,5 @@ Learn C/C++ for Film and Games.
 
 - [[Home|home]]
 - [[Introduction|introduction]]
+- [[Projects|projects]]
 - [[Resources|resources]]
