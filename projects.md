@@ -1,12 +1,14 @@
-Past, present and future projects.
+This document lists past, present and future projects. If you'd like to add or remove any future projects, let us know in the [chat][].
 
-- [ ] [Hello World][helloworld]
 
-If you'd like to add or remove any future projects, let us know in the [chat][].
+| # | Project                                | Description
+|---|----------------------------------------|------------------------------------
+| 1 | [Hello World][helloworld]              | Compile and run your first project
+| 2 |                                        |
+| 3 |                                        |
+| 4 |                                        |
+| 5 |                                        |
+| 6 |                                        |
 
 [helloworld]: https://github.com/learnclang/current
 [chat]: https://gitter.im/learnclang/general
-
-##### 1. Hello World
-
-This project covers how to compile your first program using the compiler and OS of your choice.
