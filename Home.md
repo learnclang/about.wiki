@@ -4,6 +4,7 @@ This organisation is for those interested in learning the C family of programmin
 
 - [[Introduction|introduction]]
 - [[Resources|resources]]
+- [[Recently Added|Recently Added]]
 
 #### Goals
 
