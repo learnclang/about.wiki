@@ -1,8 +1,16 @@
 Just been added to the organisation? Here's some things you should know.
 
-#### Join the conversation
+#### About this organisation
 
-We are running a live chat room, similar to IRC (if you know of it) in which you are free to chat with other members of the organisation. Come in and say hello, tell us a little bit about your motivation for learning about C and C++. Having a clear goal will make it much simpler to some day reach it.
+Even though some of us have experience with C (myself *not* included) it is otherwise safe to assume that neither of us know C or C++ very well, so do feel very welcome to ask the obvious questions (like "what is a compiler?") or to provide links to resources you recently found online.
+
+##### Join the conversation
+
+The chat room is here to keep us connected while we learn more about C and C++, so do join in if you'd like.
+
+https://gitter.im/learnclang/general
+
+The rules are similar to IRC (if you know of it) in which you are free to chat with other members of the organisation about anything you like. Say hello, tell us a little bit about your motivation for learning about C and C++. Having a clear goal will make it much simpler to some day reach it.
 
 #### The `current` Repository
 
