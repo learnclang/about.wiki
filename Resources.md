@@ -4,7 +4,9 @@ Publicly accessibly resources for learning more about C and C++.
 
 - [The C Programming Language, Dennis Ritchie][kandr]
 - [Learn C The Hard Way][lcthw]
+- [Handmade Hero][hh]
 
+[hh]: https://forums.handmadehero.org/index.php?option=com_content&view=article&id=6
 [lcthw]: http://c.learncodethehardway.org/book/
 [kandr]: http://www.iups.org/media/meeting_minutes/C.pdf
 
