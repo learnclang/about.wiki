@@ -2,7 +2,7 @@ Just been added to the organisation? Here's some things you should know.
 
 #### About this organisation
 
-Even though some of us have experience with C (myself *not* included) it is otherwise safe to assume that neither of us know C or C++ very well, so do feel very welcome to ask the obvious questions (like "what is a compiler?") or to provide links to resources you recently found online.
+Even though some of us have experience with C (myself *not* included) it is safe to assume that neither of us know C or C++ very well, so do feel very welcome to ask the obvious questions (like "what is a compiler?") or to provide links to resources you recently found online.
 
 ##### Join the conversation
 
