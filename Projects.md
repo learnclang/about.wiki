@@ -7,7 +7,7 @@ This document lists past, present and future projects. If you'd like to add or r
 | 2 | Downloader                             | Download a file off the internet via a terminal
 | 3 | Open a Window                          | Platform-dependent way of opening a new window
 | 4 | Making a New Language                  | Create an entirely new language
-| 5 | ASCII Renderer                         | Draw into a terminal using the hash-tag for pixels
+| 5 | [[ASCII Renderer|ASCII Renderer]]      | Draw into a terminal using the hash-tag for pixels
 | 6 |                                        |
 
 
