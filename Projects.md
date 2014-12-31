@@ -5,8 +5,8 @@ This document lists past, present and future projects. If you'd like to add or r
 |---|----------------------------------------|------------------------------------
 | 1 | [Hello World][helloworld]              | Compile and run your first project
 | 2 | Downloader                             | Download a file off the internet via a terminal
-| 3 |                                        |
-| 4 |                                        |
+| 3 | Open a Window                          | Platform-dependent way of opening a new window
+| 4 | Making a New Language                  | Create an entirely new language
 | 5 |                                        |
 | 6 |                                        |
 
