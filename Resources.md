@@ -26,6 +26,14 @@ Publicly accessibly resources for learning more about C and C++.
 
 [pbr]: http://www.amazon.co.uk/Physically-Based-Rendering-Matt-Pharr/dp/0123750792/ref=asap_B0034NX0WA?ie=UTF8
 
+### Compilers
+
+- [Coursera on Compilers][compilers]
+- [Writing a new language - Jonathan Blow][jon]
+
+[compilers]: https://www.coursera.org/course/compilers
+[jon]: https://www.youtube.com/user/jblow888/videos
+
 ### Architecture
 
 - [API Design for C++, Martin Reddy][adc]
