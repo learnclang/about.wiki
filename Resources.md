@@ -12,6 +12,8 @@ Publicly accessibly resources for learning more about C and C++.
 
 ### OpenGL
 
+On programming using the OpenGL library.
+
 - [Tutorials for modern OpenGL 3.3+][opengl1]
 - [Megabyte Softworks Tutorials][opengl2]
 - [Learning Modern 3D Graphics Programming][opengl3]
@@ -27,6 +29,8 @@ Publicly accessibly resources for learning more about C and C++.
 [pbr]: http://www.amazon.co.uk/Physically-Based-Rendering-Matt-Pharr/dp/0123750792/ref=asap_B0034NX0WA?ie=UTF8
 
 ### Compilers
+
+On writing your own compiler and programming languages. Note: Typically requires the use of C++ and a number of associated libraries.
 
 - [Coursera on Compilers][compilers]
 - [Writing a new language - Jonathan Blow][jon]
