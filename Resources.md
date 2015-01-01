@@ -30,7 +30,11 @@ Publicly accessibly resources for learning more about C and C++.
 
 - [Coursera on Compilers][compilers]
 - [Writing a new language - Jonathan Blow][jon]
+- [Kaleidoscope: Tutorial Introduction and the Lexer][llvmlex]
+- [Writing Your Own Toy Compiler Using Flex, Bison and LLVM][toy]
 
+[toy]: http://gnuu.org/2009/09/18/writing-your-own-toy-compiler/
+[llvmlex]: http://llvm.org/docs/tutorial/OCamlLangImpl1.html
 [compilers]: https://www.coursera.org/course/compilers
 [jon]: https://www.youtube.com/user/jblow888/videos
 
