@@ -2,6 +2,8 @@ Publicly accessibly resources for learning more about C and C++.
 
 ### C
 
+On getting up to speed with C.
+
 - [The C Programming Language, Dennis Ritchie][kandr]
 - [Learn C The Hard Way][lcthw]
 - [Handmade Hero][hh]
@@ -24,6 +26,8 @@ On programming using the OpenGL library.
 
 ### Rendering
 
+On developing rendering engines for on-line and off-line generation of pretty pictures.
+
 - [Physically Based Rendering, Matt Pharr][pbr]
 
 [pbr]: http://www.amazon.co.uk/Physically-Based-Rendering-Matt-Pharr/dp/0123750792/ref=asap_B0034NX0WA?ie=UTF8
@@ -43,6 +47,8 @@ On writing your own compiler and programming languages. Note: Typically requires
 [jon]: https://www.youtube.com/user/jblow888/videos
 
 ### Architecture
+
+On higher-level *thinking*, as opposed to programming. Learn more about what sort of mindset could help you write better software, including foundation knowledge in physics, mathematics and game theory.
 
 - [API Design for C++, Martin Reddy][adc]
 - [Game Engine Arcitecture, Jason Gregory][gea]
