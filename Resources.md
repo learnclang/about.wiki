@@ -60,6 +60,8 @@ On higher-level *thinking*, as opposed to programming. Learn more about what sor
 
 ### Blogs
 
+Finally, it can sometimes be interesting to get information directly from the horse's mouth.
+
 - http://imagineraytracer.wordpress.com/
 - http://bitsquid.blogspot.co.uk/
 - https://molecularmusings.wordpress.com/
