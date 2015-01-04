@@ -24,6 +24,12 @@ On programming using the OpenGL library.
 [opengl2]: http://www.mbsoftworks.sk/index.php?page=tutorials&series=1
 [opengl3]: http://arcsynthesis.org/gltut/
 
+### DirectX
+
+- [Practical Rendering and Computation with Direct3D 11][prc]
+
+[prc]: http://www.amazon.ca/Practical-Rendering-Computation-Direct3D-11/dp/1568817207/ref=sr_1_4?s=books&ie=UTF8&qid=1420392958&sr=1-4&keywords=directx+11
+
 ### Rendering
 
 On developing rendering engines for on-line and off-line generation of pretty pictures.
