@@ -27,7 +27,9 @@ On programming using the OpenGL library.
 ### DirectX
 
 - [Practical Rendering and Computation with Direct3D 11][prc]
+- [Online Graphics - Berkeley][ogb]
 
+[ogb]: https://www.youtube.com/user/raviramamoorthi/playlists?view=1&sort=dd
 [prc]: http://www.amazon.ca/Practical-Rendering-Computation-Direct3D-11/dp/1568817207/ref=sr_1_4?s=books&ie=UTF8&qid=1420392958&sr=1-4&keywords=directx+11
 
 ### Rendering
