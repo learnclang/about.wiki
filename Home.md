@@ -40,5 +40,5 @@ Hey, I'm Marcus and I run a research-and-development startup called Abstract Fac
 - [Company][af]
 - [LinkedIn][Marcus]
 
-[Marcus]: uk.linkedin.com/in/marcusottosson/
+[Marcus]: http://uk.linkedin.com/in/marcusottosson/
 [af]: http://abstractfactory.io
