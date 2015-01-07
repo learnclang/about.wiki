@@ -26,7 +26,7 @@ Some examples of projects we aim to comprehend, understand and eventually be abl
 2. [Alembic - Sony Pictures](https://code.google.com/p/alembic/)
 3. [OpenEXR - Industrial Light and Magic](https://github.com/openexr/openexr)
 4. [OpenSubdiv - Pixar](https://github.com/PixarAnimationStudios/OpenSubdiv)
-5. [OpenImageIO] – Sony Pictures](https://sites.google.com/site/openimageio/home)
+5. [OpenImageIO – Sony Pictures](https://sites.google.com/site/openimageio/home)
 6. [Id Software Games](https://github.com/id-Software)
 7. [Unreal Engine](https://www.unrealengine.com/ue4-on-github)
 
