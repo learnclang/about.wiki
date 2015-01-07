@@ -1,4 +1,4 @@
-This document lists past, present and future projects. If you'd like to add or remove any future projects, let us know in the [chat][].
+This document is a brief outline of *potential* projects to attempt next. If you have any ideas on interesting projects, you are welcome to drop a line about it in the [chat][].
 
 
 | # | Project                                | Description
