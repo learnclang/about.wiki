@@ -34,6 +34,7 @@ If you have some experience with C or C++, you are most welcome to host a broadc
 
 [wiki]: https://github.com/learnclang/about/wiki
 [issues]: https://github.com/learnclang/about/issues
+[Twitch]: http://www.twitch.tv/learnclang
 
 ## Rules
 
