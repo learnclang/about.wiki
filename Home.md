@@ -8,7 +8,7 @@ This organisation is for those interested in learning the C family of programmin
 - [[Resources|resources]]
 - [[Recently Added|Recently Added]]
 
-**Coommunity**
+**Community**
 
 - [learnclang on Tech-Artists.org][ta]
 - [learnclang on CGTalk][cgtalk]
