@@ -29,6 +29,3 @@ If `clone` and `pull-request` are terms new to you, I recommend having a read th
 #### Questions?
 
 If you have any questions, the chat room is where they belong. We all get notifications about updates to the chat and someone will try and answer you asap.
-
-Best,
-Marcus
