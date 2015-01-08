@@ -23,10 +23,10 @@ You'll notice that I use C and C++ interchangeably. That's because, as I underst
 
 In any case, if you're questioning your own motivation for learning either C or C++ - especially when you already know Python, Lua, Javascript or some other high-level langauge - take a moment to read through the following articles.
 
-- http://programmers.stackexchange.com/questions/14744/i-dont-know-c-and-why-should-i-learn-it
-- http://www.cprogramming.com/whyc.html
-- http://radar.oreilly.com/2012/06/why-learn-c.html
-- http://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F
+- [I don't know C, why should I learn it?](http://programmers.stackexchange.com/questions/14744/i-dont-know-c-and-why-should-i-learn-it)
+- [Why C? (cprogramming.com)](http://www.cprogramming.com/whyc.html)
+- [Why learn C? (O'Reilly)](http://radar.oreilly.com/2012/06/why-learn-c.html)
+- [Why learn C? (wikibooks)](http://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)
 
 Why am I personally doing it? Put simply, I'd like to manipulate and generate:
 
