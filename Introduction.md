@@ -30,7 +30,9 @@ Documentation takes the form of [Wiki pages][wiki] and [GitHub Issues][issues].
 
 Live Screencasts are hosted on [Twitch][] and may cover either the currently running project, or something else that is of interest to the group. Each broadcast is archived and stored on the learnclang YouTube channel (soon).
 
-If you have some experience with C or C++, you are most welcome to host a broadcast yourself, to speak about any topic you find fascinating.
+If you have some experience with C or C++, you are most welcome to host a broadcast yourself, to speak about any topic you find fascinating. You don't have to be an expert, the goal should always be to facilitate learning and raise questions. Everyone is assumed to be able to fill voids with the help of Google and other means, you can help the group by sharing your findings.
+
+> Help the group by sharing your findings
 
 [wiki]: https://github.com/learnclang/about/wiki
 [issues]: https://github.com/learnclang/about/issues
@@ -38,19 +40,19 @@ If you have some experience with C or C++, you are most welcome to host a broadc
 
 ## Rules
 
-As an overarching rule and in the interest of learning from the ground up, the general knowledge as a group must be assumed to be what has been completed in existing projects, and nothing else.
-
-This means that, if we haven't covered pointers anywhere yet, it is safe to assume that we don't know how they work. On the flipside, it does mean that once pointers have been covered in a project, or screencast, it is safe to assume that we all know of them and can build upon that knowledge in future projects, screencasts and conversations.
-
 Here are some basic prerequisites on how to best contribute to the well-being of this group.
 
 1. Be nice
 2. Be gracious
-3. Have patience, we all have other things to do during the day
+3. Have patience
+
+As an overarching rule and in the interest of learning from the ground up, the general knowledge of a group must be assumed to be what has been completed in existing projects, and nothing else.
+
+This means that, if we haven't covered pointers anywhere yet, it is safe to assume that we don't know how they work. On the flipside, it does mean that once pointers have been covered in a project, or screencast, it is safe to assume that we all know of them and can build upon that knowledge in future projects, screencasts and conversations.
 
 ## Why learn C?
 
-You'll notice that I use C and C++ interchangeably. That's because, as I understand it, C++ is (almost) a superset of C and that most of what you learn through C is applicable to C++, but not much the other way around. But perhaps more importantly, C is smaller and might provide an easier transition into thinking like a programmer than C++; although this seems to have been argued both ways if you go Google about it.
+You'll notice that the words "C" and "C++" are used interchangeably in this Wiki. That's because, as I understand it, C++ is (almost) a superset of C and that most of what you learn through C is applicable to C++, but not much the other way around. But perhaps more importantly, C is smaller and might provide an easier transition into thinking like a programmer than C++; although this seems to have been argued both ways if you go Google about it.
 
 In any case, if you're questioning your own motivation for learning either C or C++ - especially when you already know Python, Lua, Javascript or some other high-level langauge - take a moment to read through the following articles.
 
