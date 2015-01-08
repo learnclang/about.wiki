@@ -1,10 +1,10 @@
-![image](https://cloud.githubusercontent.com/assets/2152766/5562244/9ba0e3da-8e04-11e4-8864-0cb04b9da506.png)
+[[https://cloud.githubusercontent.com/assets/2152766/5662681/5e023018-9734-11e4-8441-28790fb5e1c0.png|width=400px]]
 
-## 50,000ft view
+### 50,000ft view
 
-The goal of this organisation is to be able to produce *useful* software to aid in the production of next generation film and games.
+The goal of this organisation is to be able to produce *useful* software that aid in the production of next generation film and games.
 
-The way to get there is to learn by example and complete small projects, one at a time, together, on-line and document our progress in GitHub issues, wikis and chat rooms.
+The way to get there is to learn by example and complete small projects, one at a time, together, on-line and document our progress in GitHub issues, wikis and chat rooms along with hosting and attending live screencasts.
 
 To participate in this organisation, you are assumed to have touched source-code before - be it in [Python][], [Lua][] or any other higher level language. If you haven't, I recommend having a look at [Learn Python the Hard Way](http://learnpythonthehardway.org/book) to get you started.
 
@@ -16,6 +16,33 @@ Someone will add you to the organisation once you've shown interest, and from th
 
 [Python]: http://python.org
 [Lua]: http://www.lua.org/
+
+## How We Learn
+
+There are currently two streams of learning in this group.
+
+1. Mini Projects
+2. Live Screencasts
+
+Each mini-project is meant to be completed together, here on GitHub, which is why some basic understanding of Git is preferred. We collaborate on the project and document each step of the way, so as to facilitate for new members who would like to follow in our footsteps.
+
+Documentation takes the form of [Wiki pages][wiki] and [GitHub Issues][issues].
+
+Live Screencasts are hosted on [Twitch][] and may cover either the currently running project, or something else that is of interest to the group. Each broadcast is archived and stored on the learnclang YouTube channel (soon).
+
+If you have some experience with C or C++, you are most welcome to host a broadcast yourself, to speak about any topic you find fascinating.
+
+## Rules
+
+As an overarching rule and in the interest of learning from the ground up, the general knowledge as a group must be assumed to be what has been completed in existing projects, and nothing else.
+
+This means that, if we haven't covered pointers anywhere yet, it is safe to assume that we don't know how they work. On the flipside, it does mean that once pointers have been covered in a project, or screencast, it is safe to assume that we all know of them and can build upon that knowledge in future projects, screencasts and conversations.
+
+Here are some basic prerequisites on how to best contribute to the well-being of this group.
+
+1. Be nice
+2. Be gracious
+3. Have patience, we all have other things to do during the day
 
 ## Why learn C?
 
