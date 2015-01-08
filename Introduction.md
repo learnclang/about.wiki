@@ -12,8 +12,6 @@ To join, either follow the assignments at your own pace, or join the chat-room a
 
 - [Chat](https://gitter.im/learnclang/general)
 
-Someone will add you to the organisation once you've shown interest, and from there you can add your own projects and share your progress with others.
-
 [Python]: http://python.org
 [Lua]: http://www.lua.org/
 
