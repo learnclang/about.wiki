@@ -32,6 +32,9 @@ Live Screencasts are hosted on [Twitch][] and may cover either the currently run
 
 If you have some experience with C or C++, you are most welcome to host a broadcast yourself, to speak about any topic you find fascinating.
 
+[wiki]: https://github.com/learnclang/about/wiki
+[issues]: https://github.com/learnclang/about/issues
+
 ## Rules
 
 As an overarching rule and in the interest of learning from the ground up, the general knowledge as a group must be assumed to be what has been completed in existing projects, and nothing else.
