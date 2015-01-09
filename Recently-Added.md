@@ -10,6 +10,8 @@ Being part of [the chat][chat] is the virtual equivalent of keeping your ear on 
 
 https://gitter.im/learnclang/general
 
+[chat]: https://gitter.im/learnclang/general
+
 ### Workflow of the group
 
 ##### The `current` Repository
