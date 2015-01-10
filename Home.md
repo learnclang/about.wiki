@@ -8,6 +8,13 @@ This organisation is for those interested in learning the C family of programmin
 - [[Resources|resources]]
 - [[Recently Added|Recently Added]]
 
+**Channels**
+
+- [Twitch][twitch]
+- [YouTube][yt]
+
+[yt]: https://www.youtube.com/channel/UCNoKnO8y1cnv8jfKnYCR5Zg
+[twitch]: http://www.twitch.tv/learnclang
 **Community**
 
 - [learnclang on Tech-Artists.org][ta]
@@ -18,7 +25,7 @@ This organisation is for those interested in learning the C family of programmin
 [cgtalk]: http://forums.cgsociety.org/showthread.php?p=7966987
 [ta]: http://tech-artists.org/forum/showthread.php?5204-Learn-C-C-for-Film-and-Games-on-GitHub
 
-#### Goals
+### Goals
 
 To gain a better understanding of how the computer works and the ability to produce software that aid in the creation of next-generation film and/or games.
 
