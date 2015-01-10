@@ -31,3 +31,12 @@ If `clone` and `pull-request` are terms new to you, I recommend having a read th
 #### Questions?
 
 If you have any questions, the chat room is where they belong. We all get notifications about updates to the chat and someone will try and answer you asap.
+
+#### What's next?
+
+Head on [home][] and have a look through some of the goals of this group, then move on to [the chat][chat] to stay on top of current events!
+
+[chat]: https://gitter.im/learnclang/general
+[home]: https://github.com/learnclang/about/wiki
+
+#### [`Home ->`](Home)
