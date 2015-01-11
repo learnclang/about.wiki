@@ -8,6 +8,16 @@ This organisation is for those interested in learning the C family of programmin
 - [[Resources|resources]]
 - [[Recently Added|Recently Added]]
 
+**Projects**
+
+These are the projects we've either completed or are still working on.
+
+- [1. Introduction to Compilers][1]
+- [2. User Interface and Software Distribution][2]
+
+[1]: https://github.com/learnclang/1-helloworld
+[2]: https://github.com/learnclang/current
+ 
 **Channels**
 
 - [Twitch][twitch]
