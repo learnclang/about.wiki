@@ -22,7 +22,7 @@ When including files, you can use both `<>` and `""`:
 #define PI 3.1415926
 ```
 
-A macro is a fragment of code which has been given a name. Whenever the name is used, it is replaced by the contents of the macro.
+A macro is a fragment of code which has been given a name. Whenever the name is used, it is replaced by the contents of the macro. It is a literal search-and-replace before code reaches the compiler, much like `#include` does. (?)
 
 #### Typedef
 
