@@ -15,6 +15,20 @@ When including files, you can use both `<>` and `""`:
 
 ([Source](http://en.wikibooks.org/wiki/C_Programming/Preprocessor))
 
-#### `typedef`
+#### Macro
 
-typedef is a keyword in the C and C++ programming languages. The purpose of typedef is to form complex types from more-basic machine types and assign simpler names to such combinations.
+```c
+// Example
+#define PI 3.1415926
+```
+
+A macro is a fragment of code which has been given a name. Whenever the name is used, it is replaced by the contents of the macro.
+
+#### Typedef
+
+```c
+// Example
+typedef unsigned int uint
+```
+
+In C, typedef declares a different name for a type. This can almost be thought of as similar to #define, but it is limited to type names only and is performed by the compiler instead of the preprocessor.
