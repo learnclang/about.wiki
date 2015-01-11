@@ -14,3 +14,7 @@ When including files, you can use both `<>` and `""`:
 * `""` will use *user_defined* paths.
 
 ([Source](http://en.wikibooks.org/wiki/C_Programming/Preprocessor))
+
+#### `typedef`
+
+typedef is a keyword in the C and C++ programming languages. The purpose of typedef is to form complex types from more-basic machine types and assign simpler names to such combinations.
