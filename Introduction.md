@@ -2,7 +2,7 @@
 
 ### 50,000ft view
 
-The goal of this organisation is to be able to produce *useful* software that aid in the production of next generation film and games.
+The goal of this organisation is for it's members to be able to produce useful software that aid in the production of next generation film and games.
 
 The way to get there is to learn by example and complete small projects, one at a time, together, on-line and document our progress in GitHub issues, wikis and chat rooms along with hosting and attending live screencasts.
 
