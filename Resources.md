@@ -5,9 +5,11 @@ Publicly accessibly resources for learning more about C and C++.
 On getting up to speed with C.
 
 - [The C Programming Language, Dennis Ritchie][kandr]
+- [C Programming: A Modern Approach][modern]
 - [Learn C The Hard Way][lcthw]
 - [Handmade Hero][hh]
 
+[modern]: http://www.amazon.co.uk/C-Programming-A-Modern-Approach/dp/0393979504
 [hh]: https://forums.handmadehero.org/index.php?option=com_content&view=article&id=6
 [lcthw]: http://c.learncodethehardway.org/book/
 [kandr]: http://www.iups.org/media/meeting_minutes/C.pdf
