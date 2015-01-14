@@ -14,6 +14,18 @@ On getting up to speed with C.
 [lcthw]: http://c.learncodethehardway.org/book/
 [kandr]: http://www.iups.org/media/meeting_minutes/C.pdf
 
+### Git
+
+- [Git Basics - Training][gbt]
+- [Pro Git Book][progit]
+- [Forking Workflow][fw]
+- [Getting Git Right][ggr]
+
+[progit]: http://www.git-scm.com/book/en/v2
+[ggr]: https://www.atlassian.com/git/
+[fw]: https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
+[gbt]: http://www.youtube.com/playlist?list=PLg7s6cbtAD165JTRsXh8ofwRw0PqUnkVH
+
 ### OpenGL
 
 On programming using the OpenGL library.
