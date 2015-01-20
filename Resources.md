@@ -26,6 +26,14 @@ On getting up to speed with C.
 [fw]: https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
 [gbt]: http://www.youtube.com/playlist?list=PLg7s6cbtAD165JTRsXh8ofwRw0PqUnkVH
 
+### Build Systems
+
+Automate builds with build systems.
+
+- [Compiling Maya Plug-ins with CMake][cmp]
+
+[cmp]: https://www.youtube.com/playlist?list=PL_RMNSHxKvdUFTdl12WumiqnNWLn4LDQj
+
 ### OpenGL
 
 On programming using the OpenGL library.
