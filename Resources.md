@@ -34,6 +34,18 @@ Automate builds with build systems.
 
 [cmp]: https://www.youtube.com/playlist?list=PL_RMNSHxKvdUFTdl12WumiqnNWLn4LDQj
 
+### Simple DirectMedia Layer (SDL)
+
+A common* cross-platform graphics programming library for basics such as keyboard input, getting a window up and running, sound input/output and so forth.
+
+- [SDL][]
+- [Lazy Foo SDL Tutorials][sdl]
+
+> *Common as in, Half Life 2 and other games were made using this.
+
+[SDL]: https://www.libsdl.org/
+[foo]: http://lazyfoo.net/tutorials/SDL/index.php
+
 ### OpenGL
 
 On programming using the OpenGL library.
